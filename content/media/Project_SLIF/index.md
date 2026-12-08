@@ -1,7 +1,7 @@
 ---
 title:  Synthetic Light in Flight
 prefix: "Project"
-external_link: /projects/IndustrialInspection/E-Deflectometry/#news-header
+external_link: /projects/swi/Light_in_Flight/#news-header
 media_weight: 110
 
 date: 2026-12-08
