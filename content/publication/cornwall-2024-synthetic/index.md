@@ -28,7 +28,7 @@ publication_types:
 - article
 
 # Publication name and optional abbreviated publication name.
-publication: '***eLight***'
+publication: '***arxiv preprint***'
 
 doi: '10.48550/arXiv.2407.07872'
 
