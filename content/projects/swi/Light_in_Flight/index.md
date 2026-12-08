@@ -15,3 +15,4 @@ In this project, we extend the capabilities of synthetic wavelength imaging by p
 Research news featured on official University of Arizona Websites: 
 
 -------- 
+{{< /collapsible-section >}}
