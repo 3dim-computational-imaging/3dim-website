@@ -17,7 +17,7 @@ sections:
 
         At the 3DIM Lab, we study how light carries information about an object’s shape, motion, or internal structure and how much of that information can be recovered by computational optical sensors. Our research combines principles from physical optics, signal processing, computer vision, and information theory. We bring these disciplines together to address real-world challenges in computational optics, computational imaging, holography, optical metrology, and biomedical optics, with the goal of "making the unseen visible."
 
-        ## Our Projects:
+        #### Our Projects:
     
         The techniques we develop and systems we build have applications in fields such as medicine, industrial inspection, robotics, automotive sensing, virtual reality, optical communications, or cultural heritage preservation. Current projects include techniques and systems to [image through scattering media such as tissue and fog](https://3dim.optics.arizona.edu/projects/swi/) and [multimodal 3D metrology approaches for challenging mixed-reflectance surfaces in industrial inspection](https://3dim.optics.arizona.edu/projects/industrialinspection/) and [medical imaging](https://3dim.optics.arizona.edu/projects/medical3dimaging/). Moreover, we work on [methods for precise VR eye tracking](https://3dim.optics.arizona.edu/projects/eyetracking/), [computational spectroscopy techniques for semiconductor thin-film characterization](https://3dim.optics.arizona.edu/projects/thinfilm/), and [techniques for wavefront control in holographic light engines and free-space optical communications](https://3dim.optics.arizona.edu/projects/ao/).
   - block: hero
