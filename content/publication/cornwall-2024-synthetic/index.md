@@ -28,7 +28,7 @@ publication_types:
 - article
 
 # Publication name and optional abbreviated publication name.
-publication: '***arxiv preprint***'
+publication: '***eLight***'
 
 doi: '10.48550/arXiv.2407.07872'
 
@@ -46,7 +46,7 @@ weight_SWH_LightInFlight: 100
 featured: true
 
 # Links
-url_pdf: 'https://arxiv.org/abs/2407.07872'
+url_pdf: 'https://link.springer.com/article/10.1186/s43593-026-00144-x'
 url_code: ''
 url_dataset: ''
 url_poster: ''
