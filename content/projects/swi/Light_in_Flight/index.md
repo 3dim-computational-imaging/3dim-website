@@ -14,5 +14,7 @@ In this project, we extend the capabilities of synthetic wavelength imaging by p
 --------  
 Research news featured on official University of Arizona Websites: 
 
+[**University of Arizona News Release:** "Virtually shaped light pulses let researchers peer into tissue or through fog" (Dec. 8, 2026)](https://news.arizona.edu/news/virtually-shaped-light-pulses-let-researchers-peer-tissue-or-through-fog)  
+
 -------- 
 {{< /collapsible-section >}}
