@@ -5,6 +5,8 @@ external_link: /projects/swi/Light_in_Flight/
 media_weight: 110
 
 date: 2026-12-08
+image:
+  preview-only: true
 draft: True
 ---
 **eLight** paper about [computational creation of synthetic wavelength pulses](https://arxiv.org/abs/2407.07872) is featured in [University of Arizona News](https://news.arizona.edu/news/)
