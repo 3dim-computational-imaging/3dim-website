@@ -2,7 +2,7 @@
 title:  Synthetic Light in Flight
 prefix: "Project"
 external_link: /projects/swi/Light_in_Flight/
-media_weight: 110
+media_weight: 140
 
 date: 2026-12-08
 image:
