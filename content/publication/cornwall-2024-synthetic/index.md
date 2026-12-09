@@ -45,6 +45,10 @@ weight_SWH_LightInFlight: 100
 # Display this page in a list of Featured pages?
 featured: true
 
+# Preprint info
+url_preprint: 'https://arxiv.org/abs/2407.07872'
+preprint_date: '2024'
+
 # Links
 url_pdf: 'https://link.springer.com/article/10.1186/s43593-026-00144-x'
 url_code: ''
