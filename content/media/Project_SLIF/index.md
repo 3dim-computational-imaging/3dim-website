@@ -9,4 +9,4 @@ image:
   preview-only: true
 draft: True
 ---
-**eLight** paper about [computational creation of synthetic wavelength pulses](https://arxiv.org/abs/2407.07872) is featured in [University of Arizona News](https://news.arizona.edu/news/)
+**eLight** paper about [computational creation of synthetic wavelength pulses](https://doi.org/10.1186/s43593-026-00144-x) is featured in [University of Arizona News](https://news.arizona.edu/news/)
