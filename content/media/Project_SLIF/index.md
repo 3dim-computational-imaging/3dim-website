@@ -8,4 +8,4 @@ date: 2026-12-08
 image:
   preview-only: true
 ---
-Paper about [computational creation of synthetic wavelength pulses](https://doi.org/10.1186/s43593-026-00144-x) published in **eLight** [(Cover Image Here)](https://3dim.optics.arizona.edu/media/Project_SLIF/ELIT-D-26-00009.jpg) is featured in [University of Arizona News](https://news.arizona.edu/news/virtually-shaped-light-pulses-let-researchers-peer-tissue-or-through-fog)
+Paper on [computational creation of synthetic wavelength pulses](https://doi.org/10.1186/s43593-026-00144-x) published in **eLight** [(Cover Image Here)](https://3dim.optics.arizona.edu/media/Project_SLIF/ELIT-D-26-00009.jpg) is featured on [University of Arizona News](https://news.arizona.edu/news/virtually-shaped-light-pulses-let-researchers-peer-tissue-or-through-fog)
