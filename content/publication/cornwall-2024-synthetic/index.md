@@ -30,7 +30,7 @@ publication_types:
 # Publication name and optional abbreviated publication name.
 publication: '***eLight***'
 
-doi: '10.48550/arXiv.2407.07872'
+doi: '10.1186/s43593-026-00144-x'
 
 # Summary. An optional shortened abstract.
 summary: ''
