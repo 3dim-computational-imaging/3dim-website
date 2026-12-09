@@ -1,4 +1,5 @@
 ---
+weight: 10
 title:  Synthetic Light in Flight
 prefix: "Project"
 external_link: /projects/swi/Light_in_Flight/
