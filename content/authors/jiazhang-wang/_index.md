@@ -50,7 +50,7 @@ social:
     link: https://jiazhangwang.github.io/
   - icon: google-scholar
     icon_pack: ai
-    link: https://scholar.google.com/citations?user=kVHK8m8AAAAJ&hl=en
+    link: https://scholar.google.com/citations?hl=en&user=SYBaphkAAAAJ
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/in/jiazhang-wang-103146147
