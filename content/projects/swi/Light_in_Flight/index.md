@@ -16,5 +16,14 @@ Research news featured on official University of Arizona Websites:
 
 [**University of Arizona News Release:** "Virtually shaped light pulses let researchers peer into tissue or through fog" (Dec. 8, 2026)](https://news.arizona.edu/news/virtually-shaped-light-pulses-let-researchers-peer-tissue-or-through-fog)  
 
+--------  
+Research news featured on external websites (selection):  
+[**Phys.org**: "Virtually shaped light pulses let researchers peer into tissue or through fog" (Dec. 09, 2026)](https://phys.org/news/2026-12-virtually-pulses-peer-tissue-fog.html)  
+
+[**Scienmag**: "Continuous lasers and CMOS cameras generate picosecond synthetic light pulses experimentally" (Dec. 09, 2026)](https://scienmag.com/continuous-lasers-and-cmos-cameras-generate-picosecond-synthetic-light-pulses-experimentally/)  
+
+[**Mirage News**: "Shaped Light Pulses See Through Tissue and Fog" (Dec. 10, 2026)](https://www.miragenews.com/shaped-light-pulses-see-through-tissue-and-fog-1791318/)  
+
+[**The Debrief**: "Air Force-Funded Synthetic Pulse Research Captures Images of Light's Journey Through Spzce" (Dec. 10, 2026)](https://thedebrief.org/physics/air-force-funded-synthetic-pulse-research-captures-images-of-light-s-journey-through-space/)  
 -------- 
 {{< /collapsible-section >}}
