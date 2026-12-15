@@ -24,6 +24,7 @@ Research news featured on external websites (selection):
 
 [**Mirage News**: "Shaped Light Pulses See Through Tissue and Fog" (Dec. 10, 2026)](https://www.miragenews.com/shaped-light-pulses-see-through-tissue-and-fog-1791318/)  
 
-[**The Debrief**: "Air Force-Funded Synthetic Pulse Research Captures Images of Light's Journey Through Spzce" (Dec. 10, 2026)](https://thedebrief.org/physics/air-force-funded-synthetic-pulse-research-captures-images-of-light-s-journey-through-space/)  
+[**The Debrief**: "Air Force-Funded Synthetic Pulse Research Captures Images of Light's Journey Through Space" (Dec. 10, 2026)](https://thedebrief.org/physics/air-force-funded-synthetic-pulse-research-captures-images-of-light-s-journey-through-space/)  
+
 -------- 
 {{< /collapsible-section >}}
