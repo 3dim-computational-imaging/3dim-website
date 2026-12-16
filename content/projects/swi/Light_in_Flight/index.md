@@ -22,7 +22,7 @@ Research news featured on official University of Arizona Websites:
 --------
 Research news featured on external websites (selection):
 
-[**Optics & Photonics News**: "New Computational Approach Captures Light in Flight" (Dec. 15, 2026)](https://www.optica-opn.org/home/newsroom/2026/december/new_computational_approach_captures_light_in_flight/)
+[**Optica Optics & Photonics News**: "New Computational Approach Captures Light in Flight" (Dec. 15, 2026)](https://www.optica-opn.org/home/newsroom/2026/december/new_computational_approach_captures_light_in_flight/)
 
 [**Phys.org**: "Virtually shaped light pulses let researchers peer into tissue or through fog" (Dec. 9, 2026)](https://phys.org/news/2026-12-virtually-pulses-peer-tissue-fog.html)
 
