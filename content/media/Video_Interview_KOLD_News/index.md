@@ -3,7 +3,7 @@ weight: 10
 title:  KOLD News Arizona
 prefix: "TV Interview"
 external_link: https://www.kold.com/video/2026/08/24/road-show-seeing-through-fog/
-media_weight: 120
+media_weight: 110
 
 date: 2026-08-24
 image:
