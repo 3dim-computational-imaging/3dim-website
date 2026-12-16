@@ -55,17 +55,12 @@ More:
 [\[IAQ Now\]](https://traveliaq.com/iaq-now/science/2026/12/10/researchers-reconstruct-adjustable-light-pulses/) |
 [\[Lifeboat News\]](https://lifeboat.com/blog/2026/12/virtually-shaped-light-pulses-let-researchers-peer-into-tissue-or-through-fog) |
 [\[GaitherNews Research\]](https://gaithernews.com/?edition=11&kind=study) |
-[\[World A.LIVE\]](https://worlda.live/singapore/topics/10852/2026-12-10) |
 [\[NewsBeep Israel\]](https://www.newsbeep.com/il/703161/) |
 [\[NewsBeep Ireland\]](https://www.newsbeep.com/ie/710927/) |
 [\[Söz Altı News\]](https://www.soz6.com/news/virtually-shaped-light-pulses-let-researchers-peer-into-tissue-or-through-fog) |
 [\[The Disclosure Vault\]](https://www.disclosurevault.org/docs/2dca9885-9f9b-45e2-8a26-5d8ec13c428e) |
-[\[The Fringe Feed\]](https://thefringefeed.com/feed/) |
 [\[EurekAlert!\]](https://www.eurekalert.org/news-releases/1155802) |
 [\[Brightsurf\]](https://www.brightsurf.com/news/8OMX9EZ1/virtually-shaped-light-pulses-let-researchers-peer-into-tissue-or-through-fog.html) |
-[\[World A.LIVE\]](https://worlda.live/singapore/news/2026-12-14) |
-[\[Erudite News\]](https://erudite.news/en/health/?isB0t=1&trending=student%2Cresearcher) |
-[\[QWQ Science News\]](https://qwq.in/news/science-news) |
 [\[EIN Presswire\]](https://www.einpresswire.com/article/962494617/virtually-shaped-light-pulses-let-researchers-peer-into-tissue-or-through-fog) |
 [\[Arizona Sci-Tech Gazette\]](https://arizonascitechgazette.com/article/962494617-virtually-shaped-light-pulses-let-researchers-peer-into-tissue-or-through-fog) |
 [\[MENAFN\]](https://menafn.com/1112113110/Virtually-Shaped-Light-Pulses-Let-Researchers-Peer-Into-Tissue-Or-Through-Fog) |
