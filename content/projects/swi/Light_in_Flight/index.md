@@ -17,7 +17,7 @@ Research news featured on official University of Arizona Websites:
 
 [**University of Arizona News**: "Virtually shaped light pulses let researchers peer into tissue or through fog" (Dec. 9, 2026)](https://news.arizona.edu/news/virtually-shaped-light-pulses-let-researchers-peer-tissue-or-through-fog)
 
-[**Wyant College of Optical Sciences**: "Virtually shaped light pulses let researchers peer into tissue or through fog" (Dec. 9, 2026)](https://optics.arizona.edu/news/virtually-shaped-light-pulses-let-researchers-peer-tissue-or-through-fog)
+[**Wyant College of Optical Sciences**: "Virtually shaped light pulses let... [extended version with more technical content]" (Dec. 9, 2026)](https://optics.arizona.edu/news/virtually-shaped-light-pulses-let-researchers-peer-tissue-or-through-fog)
 
 --------
 Research news featured on external websites (selection):
