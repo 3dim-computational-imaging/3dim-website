@@ -145,32 +145,33 @@ Prof. Willomitzer has directed and contributed to [research published in leading
 **Chair/Host**, [OPTICA Incubator](https://www.optica.org/en-us/events/incubator_meetings/) on [Imaging Through 100 Scattering Lengths](https://www.optica.org/en-us/events/incubator_meetings/2023/optica_incubator_on_imaging_through_100_scattering/), 2023  
 **General Chair**, OPTICA Computational Optical Sensing and Imaging (COSI), 2022    
 **Optics Chair**, IEEE International Conference on Computational Photography (ICCP), 2022  
-**General Chair**, OSA Computational Optical Sensing and Imaging (COSI), 2021  
-**Program Chair**, OSA Computational Optical Sensing and Imaging (COSI), 2020  
+**General Chair**, OPTICA Computational Optical Sensing and Imaging (COSI), 2021  
+**Program Chair**, OPTICA Computational Optical Sensing and Imaging (COSI), 2020  
 
 
 **Program Committee**,	Speckle'27 : International Conference on Speckle Phenomena and their Applications, 2027    
-**Program Committee**,	OSA Frontiers in Optics (FiO), 2026   
+**Program Committee**,	OPTICA Computational Imaging Techniques (CIT), 2027
+**Program Committee**,	OPTICA Frontiers in Optics (FiO), 2026   
 **Program Committee**,	SPIE Industrial Optical Devices and Systems (ODS), 2026   
-**Program Committee**,	OSA Computational Optical Sensing and Imaging (COSI), 2026   
-**Program Committee**,	OSA Frontiers in Optics (FiO), 2025   
+**Program Committee**,	OPTICA Computational Optical Sensing and Imaging (COSI), 2026   
+**Program Committee**,	OPTICA Frontiers in Optics (FiO), 2025   
 **Program Committee**,	SPIE Industrial Optical Devices and Systems (ODS), 2025   
-**Program Committee**,	OSA Computational Optical Sensing and Imaging (COSI), 2025    
+**Program Committee**,	OPTICA Computational Optical Sensing and Imaging (COSI), 2025    
 **Intl. Organization Committee**,  Intl. Conf. on Machine Vision and Applications (ICMVA), 2025   
-**Program Committee**, OSA Frontiers in Optics (FiO), 2024    
-**Program Committee**, OSA Computational Optical Sensing and Imaging (COSI), 2024     
+**Program Committee**, OPTICA Frontiers in Optics (FiO), 2024    
+**Program Committee**, OPTICA Computational Optical Sensing and Imaging (COSI), 2024     
 **Steering Committee**, Conf. on Optics-Photonics Design and Fabrication (ODF), 2024     
-**Program Committee**, OSA Frontiers in Optics (FiO), 2023     
-**Program Committee**, OSA Computational Optical Sensing and Imaging (COSI), 2023     
+**Program Committee**, OPTICA Frontiers in Optics (FiO), 2023     
+**Program Committee**, OPTICA Computational Optical Sensing and Imaging (COSI), 2023     
 **Program Committee**, Conf. of German Society of Applied Optics (DGaO), 2023    
-**Program Committee**, OSA Frontiers in Optics (FiO), 2022      
-**Program Committee**, OSA Computational Optical Sensing and Imaging (COSI), 2019  
+**Program Committee**, OPTICA Frontiers in Optics (FiO), 2022      
+**Program Committee**, OPTICA Computational Optical Sensing and Imaging (COSI), 2019  
 
 
 **Editor**, Light: Advanced Manufacturing, 2025 - present  
-**Editor**, OSA Optics Express (Feature Issue on COSI), 2021  
-**Editor**, OSA Applied Optics (Feature Issue on COSI), 2021  
-**Editor**, OSA Applied Optics, 2021  
+**Editor**, OPTICA Optics Express (Feature Issue on COSI), 2021  
+**Editor**, OPTICA Applied Optics (Feature Issue on COSI), 2021  
+**Editor**, OPTICA Applied Optics, 2021  
 
 
 **Reviewer**, Nature  
