@@ -150,7 +150,7 @@ Prof. Willomitzer has directed and contributed to [research published in leading
 
 
 **Program Committee**,	Speckle'27 : International Conference on Speckle Phenomena and their Applications, 2027    
-**Program Committee**,	OPTICA Computational Imaging Techniques (CIT), 2027
+**Program Committee**,	OPTICA Computational Imaging Techniques (CIT), 2027   
 **Program Committee**,	SPIE Industrial Optical Devices and Systems (ODS), 2027   
 **Program Committee**,	OPTICA Frontiers in Optics (FiO), 2026   
 **Program Committee**,	SPIE Industrial Optical Devices and Systems (ODS), 2026   
