@@ -186,6 +186,7 @@ Prof. Willomitzer has directed and contributed to [research published in leading
 **Reviewer**, IEEE International Conf. on Computational Photography (ICCP)  
 **Reviewer**, IEEE Transactions in Computational Imaging     
 **Reviewer**, Light: Advanced Manufacturing   
+**Reviewer**, Newton (Cell Press)  
 **Reviewer**, SPIE Optical Engineering   
 
 
